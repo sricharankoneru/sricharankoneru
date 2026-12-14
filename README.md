@@ -1,61 +1,47 @@
-# Hi, I'm Sricharan Koneru 👋
+# Hi, I'm Sricharan 👋
 
-Aspiring Data Engineer / Machine Learning Engineer based in Germany 🇩🇪  
-Focused on Python, SQL, and data-driven problem solving.
+**Data Engineer** · Passau, Germany · 🔎 Open to Data Engineering roles
 
----
+I build reliable data pipelines with Python, SQL and AWS, from ingestion to analytics-ready tables.
 
-## 🚀 What I Do
+## 🚆 Featured projects
 
-- Build data analysis and visualization projects
-- Solve SQL and Python problems to strengthen fundamentals
-- Learn data engineering tools (Snowflake, dbt, Airflow)
-- Work with structured and unstructured data
+### [German Rail Delay Pipeline](https://github.com/sricharankoneru/db-delay-pipeline)
+- Collects live Deutsche Bahn delay data every 10 minutes
+- Ran for 65 days: 5.8M snapshots cleaned into 342K observations
+- AWS Lambda · Glue (PySpark) · Step Functions · Athena
 
----
+### [Aerial Image Segmentation Pipeline](https://github.com/sricharankoneru/Master_Thesis)
+- Geospatial ETL into 8,000+ ML-ready records (Master's thesis)
+- GeoTIFF · GeoPackage · PyTorch Lightning · W&B
 
-## 🧰 Tech Stack
+### [Tableau Portfolio](https://github.com/sricharankoneru/Tableau-Portfolio)
+- Dashboards and data storytelling
 
-**Languages:** Python, SQL  
-**Data:** Pandas, NumPy  
-**BI Tools:** Tableau  
-**Databases:** PostgreSQL, Snowflake (learning)  
-**Cloud:** GCP (basic)
-**Tools:** Git, GitHub
+## 💼 Experience
 
----
+- 2.5 years in enterprise integration (IBM Integration Bus, IBM MQ) for an insurance client
+- Research data pipelines at Fraunhofer IFF and Otto von Guericke University Magdeburg
 
-## 📌 Featured Projects
+## 🎓 Education
 
-### 📊 Tableau Portfolio
-Dashboards and visual storytelling projects  
-→ https://github.com/sricharankoneru/Tableau-Portfolio
+- M.Sc. Computer Science, University of Passau (ongoing)
+- M.Sc. Data and Knowledge Engineering, OVGU Magdeburg (1.8)
+- B.Tech. Computer Science and Engineering, GITAM University, Hyderabad (9.14)
 
-### 🧠 Python & SQL Practice (Exercism)
-Core programming fundamentals and SQL exercises  
-→ https://github.com/sricharankoneru/Exercism
+## 📜 Certifications
 
-### 🎓 Master’s Thesis
-Research and applied technical work  
-→ https://github.com/sricharankoneru/Master_Thesis
+- AWS Certified Data Engineer – Associate
 
-### 🎓 Bachelor’s Thesis
-Foundational academic project  
-→ https://github.com/sricharankoneru/Bachelor_Thesis
+## 🧰 Tech stack
 
----
-
-## 📈 Current Focus
-
-- Python fundamentals (loops, lists, tuples, dictionaries)
-- SQL (joins, subqueries, window functions)
-- Data pipeline fundamentals
-- dbt + Snowflake + Airflow
-- Building portfolio-ready projects
+- **Languages:** Python, SQL, Bash
+- **Data processing:** PySpark, Pandas
+- **Cloud:** AWS (S3, Glue, Lambda, Athena, Step Functions, EventBridge)
+- **Databases:** PostgreSQL
+- **Streaming & integration:** MQTT, IBM MQ, REST APIs
+- **Tools:** Docker, Git, Linux
+- **BI & ML:** Tableau, PyTorch
 
 ---
-
-## 📫 Contact
-
-- LinkedIn: www.linkedin.com/in/sricharan-koneru
-- Email: koneru.sricharan@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/sricharan-koneru) · koneru.sricharan@gmail.com
