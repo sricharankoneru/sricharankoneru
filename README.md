@@ -43,4 +43,4 @@ I build reliable data pipelines with Python, SQL and AWS, from ingestion to anal
 - **BI & ML:** Tableau, PyTorch
 
 ---
-📫 [LinkedIn](https://www.linkedin.com/in/sricharankoneru) · koneru.sricharan@gmail.com
+📫 [LinkedIn](https://www.linkedin.com/in/sricharan-koneru) · koneru.sricharan@gmail.com
