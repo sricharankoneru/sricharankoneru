@@ -10,6 +10,7 @@ I build reliable data pipelines with Python, SQL and AWS, from ingestion to anal
 - Collects live Deutsche Bahn delay data every 10 minutes at 16 state-capital stations
 - Ran for 65 days: 5.8M raw snapshots deduplicated into 342K observations
 - AWS Lambda · Glue (PySpark) · Step Functions · Athena · CloudWatch · Tableau
+- [Interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/sricharan.koneru2965/viz/German_Rail_Punctuality/GermanRailPunctuality)
 
 ### [Forest Skid Trail Detection](https://github.com/sricharankoneru/forest-skid-trail-detection) (Master's thesis, Fraunhofer IFF)
 - Geospatial data preparation: large aerial orthophotos tiled into 8,000+ georeferenced, ML-ready tiles
